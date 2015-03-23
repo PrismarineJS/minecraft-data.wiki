@@ -14,8 +14,8 @@ There is currently no way to represent this difference.
 
 The resulting item is given as a dictionary of `type`, `metadata`, and `count`, along with the shape or ingredients for how to craft it.  
 `ingredients` consists of a dictionary with only `id` and `metadata`.  
-`inShape` and `outShape`'s rows contain only the item ID as simple integer values.
-The crafted item is given as several attributes of the recipe.
+`inShape` and `outShape`'s rows contain only the item ID as simple integer values.  
+The crafted item is given as several attributes of the recipe.  
 
 ## New format
 
