@@ -37,8 +37,8 @@ The recipe format, as [currently used in mineflayer](https://github.com/andrewrk
 				}
 			],
 		},
-		{ // another recipe for the same ID, maybe different meta
-			"...": "..."
+		{ // another recipe for the same ID, may be for different meta
+		// ...
 		}
 	],
 }
