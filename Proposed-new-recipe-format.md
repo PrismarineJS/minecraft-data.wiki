@@ -43,7 +43,7 @@ This is preferred if there are not many items at once, e.g. `result` in a recipe
 
 A shape is a list of rows, which are lists of items.  
 There must be at least one row with at least one item in it.  
-All rows must have the same amount of items in them.  
+All rows must have the same length.  
 Empty rows at the beginning or end of a shape may be omitted.  
 Empty colums at the end may also be omitted.  
 When an item can be crafted in a 2x2 grid, the shape may not be larger than 2x2.  
