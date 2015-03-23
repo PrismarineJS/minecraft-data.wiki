@@ -89,7 +89,7 @@ A shapeless recipe is a dictionary of `result` and `ingredients`.
 `ingredients` is a list of items.  
 `result` is a single item.  
 Items may be in any of the representations [above](#Items).  
-(`outShape` must be of the same dimensions as `inShape`.) *This should be discussed.*  
+`outShape` must be of the same dimensions as `inShape`.  
 
 ### File format
 
