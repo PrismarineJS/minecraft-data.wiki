@@ -1,3 +1,5 @@
+The recipe format, as [currently used in mineflayer](https://github.com/andrewrk/mineflayer/blob/c471b5f06fd4a5c8b07bd92e235cf02729bc9dd0/lib/enums/recipes.json).
+
 ```
 { // dictionary of ID -> recipes for that ID
 	"<result ID>": [ // list of recipes
