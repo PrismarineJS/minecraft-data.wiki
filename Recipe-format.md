@@ -20,6 +20,7 @@
 					"<C3>"
 				]
 			],
+			"outShape": ["..."] // optional, same as inShape, but the items that remain in the grid after crafting
 		},
 		{ // another recipe for the same ID, but maybe different meta
 			"type": "<result ID>"
