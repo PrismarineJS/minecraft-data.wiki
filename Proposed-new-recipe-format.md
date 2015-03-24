@@ -161,6 +161,6 @@ The recipes may not be sorted.
 }
 ```
 
-## Example parser
+## Example implementations
 
-TODO
+- [Python](https://gist.github.com/Gjum/9c0491aad1c8ec8d6f38#file-recipe-py)
