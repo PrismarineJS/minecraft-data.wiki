@@ -1,6 +1,7 @@
 ## Problems with the old format
 
-The [old format](Recipe-format) has some design flaws, which prevent it to be updated to newer Minecraft versions.
+The [old format](Recipe-format) has some design flaws, which prevent it to be updated to newer Minecraft versions.  
+This new format adresses these issues and tries to still be manually editable.  
 
 ### Metadata in the shapes
 
