@@ -120,6 +120,23 @@ The recipes may not be sorted.
 			]
 		}
 	],
+	"5": [
+		{
+			"result": {"id": 5, "meta": -1, "amount": 4},
+			"inShape": [
+				[17]
+			]
+		}
+	],
+	"280": [
+		{
+			"result": {"id": 280, "meta": -1, "amount": 4},
+			"inShape": [
+				[5],
+				[5]
+			]
+		}
+	],
 	"354": [ // cake
 		{
 			"result": 354,
@@ -132,7 +149,7 @@ The recipes may not be sorted.
 				[ 325,  325,  325],
 				[null, null, null],
 				[null, null, null]
-			],
+			]
 		}
 	],
 	"378": [ // magma cream
