@@ -74,7 +74,7 @@ Polished Granite:
 
 	[
 		[[1,1], [1,1]],
-		[[1,1], [1,1]],
+		[[1,1], [1,1]]
 	]
 	or
 	[
@@ -109,14 +109,14 @@ The recipes may not be sorted.
 			"result": {"id": 1, "meta": 2, "amount": 4},
 			"inShape": [
 				[[1,1], [1,1]],
-				[[1,1], [1,1]],
+				[[1,1], [1,1]]
 			]
 		},
 		{ // Polished Diorite
 			"result": {"id": 1, "meta": 4, "amount": 4},
 			"inShape": [
 				[[1,3], [1,3]],
-				[[1,3], [1,3]],
+				[[1,3], [1,3]]
 			]
 		}
 	],
@@ -138,7 +138,7 @@ The recipes may not be sorted.
 	"378": [ // magma cream
 		{
 			"result": 378,
-			"ingredients": [341, 377],
+			"ingredients": [341, 377]
 		}
 	]
 }
