@@ -64,3 +64,6 @@ would be `"inShape": [["A1"], ["B1"]]`,
 The numbers (`A1` to `C3`) in `inShape` are the required item's ID, or `null` if empty.
 
 `result ID` is duplicated for [convenience](https://github.com/andrewrk/mineflayer/blob/c471b5f06fd4a5c8b07bd92e235cf02729bc9dd0/lib/recipe.js#L95).
+
+## Json schema
+The [json schema](https://github.com/PrismarineJS/minecraft-data/blob/0f5f93e79b447e6d778d50dd68aae0f31f0e7b6d/enums_schemas/recipes_schema.json) automatically checks whether the recipes.json respects that format.
