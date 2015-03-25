@@ -167,4 +167,3 @@ The recipes may not be sorted.
 
 ## Json schema
 The [json schema](https://github.com/PrismarineJS/minecraft-data/blob/master/enums_schemas/recipes_schema.json) automatically checks whether the recipes.json respects that format, see the [visualization](http://prismarinejs.github.io/minecraft-data/) here.
-http://prismarinejs.github.io/minecraft-data/
