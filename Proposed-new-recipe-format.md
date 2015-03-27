@@ -7,7 +7,7 @@ This new format adresses these issues and tries to still be manually editable.
 
 Both Stonebricks and Smooth Granite use a 2x2 of Stone (ID=1), however depending on the metadata, they use two different recipes: (1:0 as in id:meta)
 - 2x2 of 1:0 for Stonebricks,
-- 2x2 of 1:1 for Smooth Granite.
+- 2x2 of 1:1 for Polished Granite.
 
 There is currently no way to represent this difference.
 
